@@ -1,0 +1,827 @@
+-rw-r--r--  1 aeleekim  staff  634138667 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 1일째/clip-2010-12-10 20;22;36.mov
+-rw-r--r--  1 aeleekim  staff  600977063 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 1일째/clip-2010-12-10 20;38;52.mov
+-rw-r--r--  1 aeleekim  staff  314222435 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 1일째/clip-2010-12-21 22;03;36.mov
+-rw-r--r--  1 aeleekim  staff  302401215 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 1일째/clip-2010-12-21 22;05;43.mov
+-rw-r--r--  1 aeleekim  staff  40783 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  9864 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  78723983 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 2일째/clip-2010-12-21 22;03;36.mov
+-rw-r--r--  1 aeleekim  staff  26487015 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 2일째/clip-2010-12-21 22;05;43.mov
+-rw-r--r--  1 aeleekim  staff  305096467 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 2일째/clip-2010-12-21 22;33;22.mov
+-rw-r--r--  1 aeleekim  staff  15809 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  6132 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  361535075 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 3일째/clip-2010-12-23 21;59;23.mov
+-rw-r--r--  1 aeleekim  staff  10657 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3108 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  246608947 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 4일째/clip-2010-12-24 12;32;35.mov
+-rw-r--r--  1 aeleekim  staff  214512167 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 4일째/clip-2010-12-24 12;59;40.mov
+-rw-r--r--  1 aeleekim  staff  15219 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 4일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4860 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 25- 새로운 이벤트 - 4일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  283239495 Dec  7  2010 /Volumes/Apple/iMovie Events.localized//10- 12- 7- 새로운 이벤트/clip-2010-12-07 19;03;56.mov
+-rw-r--r--  1 aeleekim  staff  9043 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 7- 새로운 이벤트/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2956 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//10- 12- 7- 새로운 이벤트/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  714732313 Nov 20  2011 /Volumes/Apple/iMovie Events.localized//2011년 11월/clip-2011-11-15 09;20;12.mov
+-rw-r--r--  1 aeleekim  staff  16917 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//2011년 11월/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3736 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//2011년 11월/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  421134737 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 15;41;23.mov
+-rw-r--r--  1 aeleekim  staff  2170978865 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 15;42;42.mov
+-rw-r--r--  1 aeleekim  staff  968488713 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 15;45;02.mov
+-rw-r--r--  1 aeleekim  staff  669250281 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 15;53;24.mov
+-rw-r--r--  1 aeleekim  staff  978422601 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 15;56;31.mov
+-rw-r--r--  1 aeleekim  staff  501857385 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;01;16.mov
+-rw-r--r--  1 aeleekim  staff  184532625 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;02;02.mov
+-rw-r--r--  1 aeleekim  staff  886670745 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;11;28.mov
+-rw-r--r--  1 aeleekim  staff  908458625 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;12;45.mov
+-rw-r--r--  1 aeleekim  staff  581971553 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;26;51.mov
+-rw-r--r--  1 aeleekim  staff  740098793 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;28;00.mov
+-rw-r--r--  1 aeleekim  staff  227492985 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;32;08.mov
+-rw-r--r--  1 aeleekim  staff  202960865 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;32;58.mov
+-rw-r--r--  1 aeleekim  staff  1048682633 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;39;20.mov
+-rw-r--r--  1 aeleekim  staff  1328653505 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;41;24.mov
+-rw-r--r--  1 aeleekim  staff  688589481 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;44;37.mov
+-rw-r--r--  1 aeleekim  staff  191377529 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;54;35.mov
+-rw-r--r--  1 aeleekim  staff  1002970217 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;55;55.mov
+-rw-r--r--  1 aeleekim  staff  743130129 Oct  7  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 16;59;23.mov
+-rw-r--r--  1 aeleekim  staff  18428745 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-06 18;03;26.mov
+-rw-r--r--  1 aeleekim  staff  142863929 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;05;01.mov
+-rw-r--r--  1 aeleekim  staff  277408593 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;05;18.mov
+-rw-r--r--  1 aeleekim  staff  288267105 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;07;27.mov
+-rw-r--r--  1 aeleekim  staff  1463767921 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;08;28.mov
+-rw-r--r--  1 aeleekim  staff  343179177 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;29;24.mov
+-rw-r--r--  1 aeleekim  staff  65505681 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;32;38.mov
+-rw-r--r--  1 aeleekim  staff  723298337 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;33;34.mov
+-rw-r--r--  1 aeleekim  staff  41317953 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;35;58.mov
+-rw-r--r--  1 aeleekim  staff  95914777 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;38;53.mov
+-rw-r--r--  1 aeleekim  staff  594489473 Oct 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-10 21;42;24.mov
+-rw-r--r--  1 aeleekim  staff  2079035337 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-18 21;07;08.mov
+-rw-r--r--  1 aeleekim  staff  714035265 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-18 21;12;11.mov
+-rw-r--r--  1 aeleekim  staff  446986929 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-18 21;15;11.mov
+-rw-r--r--  1 aeleekim  staff  1868952473 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-18 21;15;59.mov
+-rw-r--r--  1 aeleekim  staff  955604089 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-27 20;50;40.mov
+-rw-r--r--  1 aeleekim  staff  305228345 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/clip-2012-10-27 20;53;41.mov
+-rw-r--r--  1 aeleekim  staff  475299 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  91176 Nov 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 10월/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  120851801 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-22 18;49;33.mov
+-rw-r--r--  1 aeleekim  staff  1306502145 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-22 18;51;42.mov
+-rw-r--r--  1 aeleekim  staff  1835643777 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-22 18;55;32.mov
+-rw-r--r--  1 aeleekim  staff  444057081 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-22 18;59;57.mov
+-rw-r--r--  1 aeleekim  staff  3223889881 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-22 19;26;08.mov
+-rw-r--r--  1 aeleekim  staff  774170505 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-22 19;40;32.mov
+-rw-r--r--  1 aeleekim  staff  1530788281 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-22 19;42;33.mov
+-rw-r--r--  1 aeleekim  staff  300825729 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-22 20;29;43.mov
+-rw-r--r--  1 aeleekim  staff  997979553 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 14;02;07.mov
+-rw-r--r--  1 aeleekim  staff  1979358953 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 14;03;18.mov
+-rw-r--r--  1 aeleekim  staff  249742609 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 14;09;22.mov
+-rw-r--r--  1 aeleekim  staff  406453713 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 14;30;23.mov
+-rw-r--r--  1 aeleekim  staff  624681289 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 15;07;18.mov
+-rw-r--r--  1 aeleekim  staff  1346509161 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;13;00.mov
+-rw-r--r--  1 aeleekim  staff  2497542785 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;15;19.mov
+-rw-r--r--  1 aeleekim  staff  3452130985 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;29;49.mov
+-rw-r--r--  1 aeleekim  staff  949607921 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;36;55.mov
+-rw-r--r--  1 aeleekim  staff  227233777 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;39;02.mov
+-rw-r--r--  1 aeleekim  staff  225055481 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;39;25.mov
+-rw-r--r--  1 aeleekim  staff  226316137 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;40;11.mov
+-rw-r--r--  1 aeleekim  staff  567189977 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;41;02.mov
+-rw-r--r--  1 aeleekim  staff  450961273 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 16;44;28.mov
+-rw-r--r--  1 aeleekim  staff  177943442 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 17;00;54.mov
+-rw-r--r--  1 aeleekim  staff  59856809 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 17;33;34.mov
+-rw-r--r--  1 aeleekim  staff  1053472393 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 17;33;43.mov
+-rw-r--r--  1 aeleekim  staff  253359313 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/clip-2012-11-23 17;36;07.mov
+-rw-r--r--  1 aeleekim  staff  425343 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  73412 Dec  8  2012 /Volumes/Apple/iMovie Events.localized//2012년 11월/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  326423089 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 12;53;28.mov
+-rw-r--r--  1 aeleekim  staff  425813529 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 12;54;19.mov
+-rw-r--r--  1 aeleekim  staff  546685737 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 12;58;36.mov
+-rw-r--r--  1 aeleekim  staff  142683777 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 13;02;38.mov
+-rw-r--r--  1 aeleekim  staff  459028777 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 13;04;05.mov
+-rw-r--r--  1 aeleekim  staff  488979193 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;10;42.mov
+-rw-r--r--  1 aeleekim  staff  99416897 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;11;33.mov
+-rw-r--r--  1 aeleekim  staff  393430145 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;13;33.mov
+-rw-r--r--  1 aeleekim  staff  204534921 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;14;53.mov
+-rw-r--r--  1 aeleekim  staff  609178249 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;16;07.mov
+-rw-r--r--  1 aeleekim  staff  316783713 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;17;28.mov
+-rw-r--r--  1 aeleekim  staff  590493409 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;24;14.mov
+-rw-r--r--  1 aeleekim  staff  186888969 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;25;30.mov
+-rw-r--r--  1 aeleekim  staff  572817705 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;30;11.mov
+-rw-r--r--  1 aeleekim  staff  913707881 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;31;05.mov
+-rw-r--r--  1 aeleekim  staff  190583417 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;33;29.mov
+-rw-r--r--  1 aeleekim  staff  31220881 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;34;56.mov
+-rw-r--r--  1 aeleekim  staff  357560217 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;38;58.mov
+-rw-r--r--  1 aeleekim  staff  417031777 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;40;10.mov
+-rw-r--r--  1 aeleekim  staff  1467886081 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 14;41;57.mov
+-rw-r--r--  1 aeleekim  staff  902029609 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;06;43.mov
+-rw-r--r--  1 aeleekim  staff  157683265 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;12;04.mov
+-rw-r--r--  1 aeleekim  staff  910798753 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;20;33.mov
+-rw-r--r--  1 aeleekim  staff  272758665 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;24;46.mov
+-rw-r--r--  1 aeleekim  staff  315449153 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;30;52.mov
+-rw-r--r--  1 aeleekim  staff  460792945 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;32;14.mov
+-rw-r--r--  1 aeleekim  staff  131030049 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;32;48.mov
+-rw-r--r--  1 aeleekim  staff  177127625 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;33;44.mov
+-rw-r--r--  1 aeleekim  staff  278436465 Dec 13  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-08 15;34;26.mov
+-rw-r--r--  1 aeleekim  staff  58042057 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-19 19;21;53.mov
+-rw-r--r--  1 aeleekim  staff  2218757401 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-19 20;40;17.mov
+-rw-r--r--  1 aeleekim  staff  281294585 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-19 20;44;47.mov
+-rw-r--r--  1 aeleekim  staff  400593873 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-21 20;24;19.mov
+-rw-r--r--  1 aeleekim  staff  2288663465 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-21 20;24;58.mov
+-rw-r--r--  1 aeleekim  staff  727489953 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-21 20;28;44.mov
+-rw-r--r--  1 aeleekim  staff  162688969 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-21 20;30;48.mov
+-rw-r--r--  1 aeleekim  staff  1208558977 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-21 20;31;18.mov
+-rw-r--r--  1 aeleekim  staff  223122537 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-24 19;17;31.mov
+-rw-r--r--  1 aeleekim  staff  1382638753 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 12;52;55.mov
+-rw-r--r--  1 aeleekim  staff  502989753 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 12;54;54.mov
+-rw-r--r--  1 aeleekim  staff  1216511737 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;13;31.mov
+-rw-r--r--  1 aeleekim  staff  630124793 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;15;49.mov
+-rw-r--r--  1 aeleekim  staff  612680929 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;17;31.mov
+-rw-r--r--  1 aeleekim  staff  822908777 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;19;14.mov
+-rw-r--r--  1 aeleekim  staff  212496889 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;21;32.mov
+-rw-r--r--  1 aeleekim  staff  537246073 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;23;08.mov
+-rw-r--r--  1 aeleekim  staff  856520937 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;25;47.mov
+-rw-r--r--  1 aeleekim  staff  106859033 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;30;29.mov
+-rw-r--r--  1 aeleekim  staff  240968929 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;31;28.mov
+-rw-r--r--  1 aeleekim  staff  123370385 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;31;54.mov
+-rw-r--r--  1 aeleekim  staff  418277609 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;34;01.mov
+-rw-r--r--  1 aeleekim  staff  327777585 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;34;41.mov
+-rw-r--r--  1 aeleekim  staff  207929913 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;35;15.mov
+-rw-r--r--  1 aeleekim  staff  358194849 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;36;03.mov
+-rw-r--r--  1 aeleekim  staff  706173105 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 14;59;32.mov
+-rw-r--r--  1 aeleekim  staff  363636377 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;01;21.mov
+-rw-r--r--  1 aeleekim  staff  683462537 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;02;15.mov
+-rw-r--r--  1 aeleekim  staff  445580105 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;05;03.mov
+-rw-r--r--  1 aeleekim  staff  743753985 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;06;34.mov
+-rw-r--r--  1 aeleekim  staff  367108473 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;08;19.mov
+-rw-r--r--  1 aeleekim  staff  390402529 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;08;51.mov
+-rw-r--r--  1 aeleekim  staff  352465865 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;11;45.mov
+-rw-r--r--  1 aeleekim  staff  320404873 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;13;00.mov
+-rw-r--r--  1 aeleekim  staff  203309817 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;13;48.mov
+-rw-r--r--  1 aeleekim  staff  257967761 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-28 15;14;09.mov
+-rw-r--r--  1 aeleekim  staff  324272833 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/clip-2012-12-29 20;39;30.mov
+-rw-r--r--  1 aeleekim  staff  704039 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  148512 Dec 31  2012 /Volumes/Apple/iMovie Events.localized//2012년 12월/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2581117497 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-09 19;15;47.mov
+-rw-r--r--  1 aeleekim  staff  30114769 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 16;35;39.mov
+-rw-r--r--  1 aeleekim  staff  144797361 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 16;36;26.mov
+-rw-r--r--  1 aeleekim  staff  239309857 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 16;45;31.mov
+-rw-r--r--  1 aeleekim  staff  174112841 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 16;47;32.mov
+-rw-r--r--  1 aeleekim  staff  200864257 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 16;50;11.mov
+-rw-r--r--  1 aeleekim  staff  2132841497 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 16;52;25.mov
+-rw-r--r--  1 aeleekim  staff  2359574777 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 17;19;50.mov
+-rw-r--r--  1 aeleekim  staff  190775545 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 17;36;38.mov
+-rw-r--r--  1 aeleekim  staff  290052633 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/clip-2012-08-20 17;37;10.mov
+-rw-r--r--  1 aeleekim  staff  159783 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  28958 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//2012년 8월/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  60901401 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 18;29;04.mov
+-rw-r--r--  1 aeleekim  staff  479786225 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;13;38.mov
+-rw-r--r--  1 aeleekim  staff  2786171305 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;14;30.mov
+-rw-r--r--  1 aeleekim  staff  70301489 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;18;44.mov
+-rw-r--r--  1 aeleekim  staff  40441057 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;21;29.mov
+-rw-r--r--  1 aeleekim  staff  381004865 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;22;06.mov
+-rw-r--r--  1 aeleekim  staff  1463161129 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;22;35.mov
+-rw-r--r--  1 aeleekim  staff  2880015729 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;24;11.mov
+-rw-r--r--  1 aeleekim  staff  511353321 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;27;51.mov
+-rw-r--r--  1 aeleekim  staff  715804025 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;28;39.mov
+-rw-r--r--  1 aeleekim  staff  587273753 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;30;15.mov
+-rw-r--r--  1 aeleekim  staff  3447641393 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;31;32.mov
+-rw-r--r--  1 aeleekim  staff  949622657 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;41;45.mov
+-rw-r--r--  1 aeleekim  staff  2167591297 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;48;53.mov
+-rw-r--r--  1 aeleekim  staff  150654561 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-03 19;53;08.mov
+-rw-r--r--  1 aeleekim  staff  103521041 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-08 12;10;51.mov
+-rw-r--r--  1 aeleekim  staff  1670068393 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-08 12;11;16.mov
+-rw-r--r--  1 aeleekim  staff  1568959945 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-08 12;13;57.mov
+-rw-r--r--  1 aeleekim  staff  527834481 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 12;16;15.mov
+-rw-r--r--  1 aeleekim  staff  984115593 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 12;17;56.mov
+-rw-r--r--  1 aeleekim  staff  1099845625 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 12;25;11.mov
+-rw-r--r--  1 aeleekim  staff  468221009 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 13;18;29.mov
+-rw-r--r--  1 aeleekim  staff  696040305 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 13;30;21.mov
+-rw-r--r--  1 aeleekim  staff  537318593 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 14;18;25.mov
+-rw-r--r--  1 aeleekim  staff  2537951849 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 14;23;03.mov
+-rw-r--r--  1 aeleekim  staff  5035167281 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 14;43;27.mov
+-rw-r--r--  1 aeleekim  staff  1332475345 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 14;48;11.mov
+-rw-r--r--  1 aeleekim  staff  513537065 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 14;49;44.mov
+-rw-r--r--  1 aeleekim  staff  660675409 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 14;50;23.mov
+-rw-r--r--  1 aeleekim  staff  733613625 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 14;51;07.mov
+-rw-r--r--  1 aeleekim  staff  885910785 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/clip-2012-09-09 14;57;09.mov
+-rw-r--r--  1 aeleekim  staff  794813 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  93554 Sep 10  2012 /Volumes/Apple/iMovie Events.localized//2012년 9월/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  314222435 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//First Bath/clip-2010-12-21 22;03;36.mov
+-rw-r--r--  1 aeleekim  staff  302401215 Dec 25  2010 /Volumes/Apple/iMovie Events.localized//First Bath/clip-2010-12-21 22;05;43.mov
+-rw-r--r--  1 aeleekim  staff  17079 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//First Bath/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4816 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//First Bath/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  413233081 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-11-11 21;09;25.mov
+-rw-r--r--  1 aeleekim  staff  170319705 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-11-11 21;11;42.mov
+-rw-r--r--  1 aeleekim  staff  266094346 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-11-18 12;57;40.mov
+-rw-r--r--  1 aeleekim  staff  696706227 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-11-23 14;52;49.mov
+-rw-r--r--  1 aeleekim  staff  673803491 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-11-23 14;55;05.mov
+-rw-r--r--  1 aeleekim  staff  625206251 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-12-08 15;10;05.mov
+-rw-r--r--  1 aeleekim  staff  52911465 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-12-08 15;37;15.mov
+-rw-r--r--  1 aeleekim  staff  227014617 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-12-08 15;38;20.mov
+-rw-r--r--  1 aeleekim  staff  250837425 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/clip-2012-12-08 15;41;12.mov
+-rw-r--r--  1 aeleekim  staff  1117707 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  112968 Dec  9  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  143148 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  20680 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  88341815 Jan 10  2011 /Volumes/Apple/iMovie Events.localized//날개짓 - 1일째/clip-2011-01-06 21;00;58.mov
+-rw-r--r--  1 aeleekim  staff  5621 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//날개짓 - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2660 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//날개짓 - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1361242991 Jan 10  2011 /Volumes/Apple/iMovie Events.localized//날개짓 - 2일째/clip-2011-01-09 17;46;11.mov
+-rw-r--r--  1 aeleekim  staff  34497 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//날개짓 - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5360 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//날개짓 - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1766306329 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-11-24 17;44;02.mov
+-rw-r--r--  1 aeleekim  staff  667508241 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-11-24 17;46;47.mov
+-rw-r--r--  1 aeleekim  staff  1271131129 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-11-24 17;47;57.mov
+-rw-r--r--  1 aeleekim  staff  161041785 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-06 11;54;40.mov
+-rw-r--r--  1 aeleekim  staff  436176537 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-15 19;47;28.mov
+-rw-r--r--  1 aeleekim  staff  734514865 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-15 19;48;08.mov
+-rw-r--r--  1 aeleekim  staff  804789809 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-16 20;47;18.mov
+-rw-r--r--  1 aeleekim  staff  1352717361 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-17 13;46;23.mov
+-rw-r--r--  1 aeleekim  staff  775872553 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-17 13;48;53.mov
+-rw-r--r--  1 aeleekim  staff  535331961 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-17 14;05;47.mov
+-rw-r--r--  1 aeleekim  staff  262777401 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-17 14;06;37.mov
+-rw-r--r--  1 aeleekim  staff  591701201 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-17 14;07;25.mov
+-rw-r--r--  1 aeleekim  staff  434462697 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-17 14;20;18.mov
+-rw-r--r--  1 aeleekim  staff  646233217 Dec 17  2011 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/clip-2011-12-17 14;35;16.mov
+-rw-r--r--  1 aeleekim  staff  212363 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  38544 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//돌잔치 2011-12-17/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--@ 1 aeleekim  staff  37236 Oct  5 00:40 /Volumes/Apple/iMovie Events.localized//목욕/iMovie Movie Cache/Cache-25.mov
+-rw-r--r--  1 aeleekim  staff  37378 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//목욕/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--@ 1 aeleekim  staff  10968 Oct  5 00:40 /Volumes/Apple/iMovie Events.localized//목욕/iMovie Thumbnails/iMovie Movie Cache/Cache-25.mov
+-rw-r--r--  1 aeleekim  staff  10986 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//목욕/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  25808250 Feb  5  2011 /Volumes/Apple/iMovie Events.localized//목욕/MOV01111.mov
+-rw-r--r--  1 aeleekim  staff  19352622 Feb  5  2011 /Volumes/Apple/iMovie Events.localized//목욕/MOV01129.mov
+-rw-r--r--  1 aeleekim  staff  34595606 Feb  5  2011 /Volumes/Apple/iMovie Events.localized//목욕/MOV01130.mov
+-rw-r--r--  1 aeleekim  staff  85199614 Feb  5  2011 /Volumes/Apple/iMovie Events.localized//목욕/MOV01131.mov
+-rw-r--r--  1 aeleekim  staff  32499462 Feb  5  2011 /Volumes/Apple/iMovie Events.localized//목욕/MOV01132.mov
+-rw-r--r--  1 aeleekim  staff  149315231 Jan 10  2011 /Volumes/Apple/iMovie Events.localized//비몽사몽/clip-2011-01-02 15;50;24.mov
+-rw-r--r--  1 aeleekim  staff  391998459 Jan 10  2011 /Volumes/Apple/iMovie Events.localized//비몽사몽/clip-2011-01-02 15;51;12.mov
+-rw-r--r--  1 aeleekim  staff  114785787 Jan 10  2011 /Volumes/Apple/iMovie Events.localized//비몽사몽/clip-2011-01-02 15;52;02.mov
+-rw-r--r--  1 aeleekim  staff  21075 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//비몽사몽/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  6444 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//비몽사몽/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  398708011 Dec 28  2010 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 10- 12- 28-/clip-2010-12-28 14;31;02.mov
+-rw-r--r--  1 aeleekim  staff  12003 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 10- 12- 28-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3368 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 10- 12- 28-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  292886311 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-/clip-2011-01-02 15;53;05.mov
+-rw-r--r--  1 aeleekim  staff  145444631 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-/clip-2011-01-02 20;48;15.mov
+-rw-r--r--  1 aeleekim  staff  177500159 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-/clip-2011-01-02 20;49;02.mov
+-rw-r--r--  1 aeleekim  staff  308053871 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-/clip-2011-01-06 20;59;47.mov
+-rw-r--r--  1 aeleekim  staff  26371 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  8676 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  8951859 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 5일째/clip-2010-12-30 10;17;08.mov
+-rw-r--r--  1 aeleekim  staff  3873 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 5일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2552 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 5일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1056804995 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 6일째/clip-2011-01-05 20;57;38.mov
+-rw-r--r--  1 aeleekim  staff  24689 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 6일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4976 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 6일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  506409191 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 7일째/clip-2011-01-07 20;55;37 1.mov
+-rw-r--r--  1 aeleekim  staff  148619155 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 7일째/clip-2011-01-07 20;55;37.mov
+-rw-r--r--  1 aeleekim  staff  148213915 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 7일째/clip-2011-01-07 20;57;57.mov
+-rw-r--r--  1 aeleekim  staff  338192807 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 7일째/clip-2011-01-07 21;12;16 1.mov
+-rw-r--r--  1 aeleekim  staff  34032027 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 7일째/clip-2011-01-07 21;12;16.mov
+-rw-r--r--  1 aeleekim  staff  35305 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 7일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  10932 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 7일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  258270131 Jan 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 8일째/clip-2011-01-11 19;50;57.mov
+-rw-r--r--  1 aeleekim  staff  8245 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 8일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3020 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 11-2 - 8일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  11372595 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 1일째/clip-2011-01-16 00;33;47.mov
+-rw-r--r--  1 aeleekim  staff  3833 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2552 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  621239083 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 2일째/clip-2011-01-18 10;12;21.mov
+-rw-r--r--  1 aeleekim  staff  1048910735 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 2일째/clip-2011-01-18 20;37;05.mov
+-rw-r--r--  1 aeleekim  staff  39599 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7696 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  345127159 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 3일째/clip-2011-01-22 14;10;02.mov
+-rw-r--r--  1 aeleekim  staff  426417155 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 3일째/clip-2011-01-22 14;10;44.mov
+-rw-r--r--  1 aeleekim  staff  388816579 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 3일째/clip-2011-01-22 18;09;42.mov
+-rw-r--r--  1 aeleekim  staff  711508299 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 3일째/clip-2011-01-22 18;10;49.mov
+-rw-r--r--  1 aeleekim  staff  331831999 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 3일째/clip-2011-01-22 18;21;16.mov
+-rw-r--r--  1 aeleekim  staff  58857 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  13468 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  761080507 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 4일째/clip-2011-01-24 21;09;38.mov
+-rw-r--r--  1 aeleekim  staff  17017 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 4일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4040 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 4일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1020954259 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 5일째/clip-2011-01-25 20;10;23.mov
+-rw-r--r--  1 aeleekim  staff  207581295 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 5일째/clip-2011-01-25 20;16;53.mov
+-rw-r--r--  1 aeleekim  staff  836119891 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 5일째/clip-2011-01-25 20;17;16.mov
+-rw-r--r--  1 aeleekim  staff  421252351 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 5일째/clip-2011-01-25 20;32;46.mov
+-rw-r--r--  1 aeleekim  staff  56347 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 5일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  11696 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 5일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1465346903 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 6일째/clip-2011-01-27 19;48;40.mov
+-rw-r--r--  1 aeleekim  staff  353749559 Jan 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 6일째/clip-2011-01-27 19;57;33.mov
+-rw-r--r--  1 aeleekim  staff  40339 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 6일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7588 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 1- 27- - 6일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1902149657 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 1일째/clip-2011-09-19 16;35;44.mov
+-rw-r--r--  1 aeleekim  staff  41945 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  6224 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  728060633 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 2일째/clip-2011-09-22 08;43;13.mov
+-rw-r--r--  1 aeleekim  staff  17409 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3896 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1901771697 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 3일째/clip-2011-09-24 12;52;54.mov
+-rw-r--r--  1 aeleekim  staff  1041148073 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 3일째/clip-2011-09-24 12;55;31.mov
+-rw-r--r--  1 aeleekim  staff  31144147 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 3일째/clip-2011-09-24 12;57;19.mov
+-rw-r--r--  1 aeleekim  staff  56809 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  10152 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  964004961 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 4일째/clip-2011-09-29 17;53;44.mov
+-rw-r--r--  1 aeleekim  staff  21505 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 4일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4388 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 4일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  286927233 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 5일째/clip-2011-10-04 20;33;39.mov
+-rw-r--r--  1 aeleekim  staff  321551321 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 5일째/clip-2011-10-04 20;34;13.mov
+-rw-r--r--  1 aeleekim  staff  15995 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 5일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5020 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 5일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  868267689 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 6일째/clip-2011-10-13 19;53;26.mov
+-rw-r--r--  1 aeleekim  staff  16257 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 6일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3968 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 6일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1269581209 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 7일째/clip-2011-10-14 19;09;54.mov
+-rw-r--r--  1 aeleekim  staff  26129 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 7일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4964 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 7일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  546479225 Oct 26  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 8일째/clip-2011-09-24 12;57;19.mov
+-rw-r--r--  1 aeleekim  staff  735458233 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 8일째/clip-2011-10-19 18;15;43.mov
+-rw-r--r--  1 aeleekim  staff  2780608417 Oct 26  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 8일째/clip-2011-10-19 18;17;21 1.mov
+-rw-r--r--  1 aeleekim  staff  78693 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 8일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  12880 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 8일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  973185913 Oct 25  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 9일째/clip-2011-10-23 19;21;25.mov
+-rw-r--r--  1 aeleekim  staff  23177 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 9일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4280 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 10- 25- - 9일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1142407689 Nov 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 11- - 1일째/clip-2011-10-28 08;48;12.mov
+-rw-r--r--  1 aeleekim  staff  184274833 Nov 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 11- - 1일째/clip-2011-10-28 08;49;33.mov
+-rw-r--r--  1 aeleekim  staff  26399 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 11- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5920 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 11- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2415902145 Nov 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 11- - 2일째/clip-2011-11-04 09;52;04.mov
+-rw-r--r--  1 aeleekim  staff  1018905929 Nov 11  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 11- - 2일째/clip-2011-11-04 09;56;43.mov
+-rw-r--r--  1 aeleekim  staff  66543 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 11- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  9976 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 11- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2479347505 Nov 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 20- - 1일째/clip-2011-11-12 08;46;51.mov
+-rw-r--r--  1 aeleekim  staff  3019880577 Nov 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 20- - 1일째/clip-2011-11-12 08;51;33.mov
+-rw-r--r--  1 aeleekim  staff  93411 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 20- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  13000 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 11- 20- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4237113377 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 1일째/clip-2011-12-18 14;30;34.mov
+-rw-r--r--  1 aeleekim  staff  1815051033 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 1일째/clip-2011-12-18 18;41;26.mov
+-rw-r--r--  1 aeleekim  staff  1456419433 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 1일째/clip-2011-12-24 20;41;23.mov
+-rw-r--r--  1 aeleekim  staff  143261 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  19608 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  13808297 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 2일째/clip-2011-12-24 09;41;46.mov
+-rw-r--r--  1 aeleekim  staff  450738225 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 2일째/clip-2011-12-29 10;28;24.mov
+-rw-r--r--  1 aeleekim  staff  16279 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5152 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2003211369 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 3일째/clip-2011-12-26 19;31;09.mov
+-rw-r--r--  1 aeleekim  staff  88578705 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 3일째/clip-2011-12-26 19;35;01.mov
+-rw-r--r--  1 aeleekim  staff  460612969 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 3일째/clip-2011-12-30 10;14;31.mov
+-rw-r--r--  1 aeleekim  staff  1120421785 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 3일째/clip-2011-12-30 10;15;18.mov
+-rw-r--r--  1 aeleekim  staff  76599 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  13916 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  230511961 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 4일째/clip-2011-12-29 15;04;35.mov
+-rw-r--r--  1 aeleekim  staff  7082458193 Dec 30  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 4일째/clip-2011-12-29 15;05;54.mov
+-rw-r--r--  1 aeleekim  staff  154751 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 4일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  15416 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 12- 30- - 4일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  16961 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3144 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  38190 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4232 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  39981 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4320 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  56055 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 4일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5880 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 4일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  15310 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 5일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4440 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 5일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  49109 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 6일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4776 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 6일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  37057 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 7일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4176 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 7일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  84432 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 8일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7716 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 8일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  911868265 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 1일째/clip-2011-02-06 20;59;14.mov
+-rw-r--r--  1 aeleekim  staff  180101465 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 1일째/clip-2011-02-06 21;32;15.mov
+-rw-r--r--  1 aeleekim  staff  26563 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5984 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  11903625 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;33;11.mov
+-rw-r--r--  1 aeleekim  staff  734216113 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;34;04.mov
+-rw-r--r--  1 aeleekim  staff  1076450881 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;37;50.mov
+-rw-r--r--  1 aeleekim  staff  111988321 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;42;52.mov
+-rw-r--r--  1 aeleekim  staff  9421497 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;44;32.mov
+-rw-r--r--  1 aeleekim  staff  1583803921 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;44;36.mov
+-rw-r--r--  1 aeleekim  staff  955977345 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;47;40.mov
+-rw-r--r--  1 aeleekim  staff  831995337 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;50;08.mov
+-rw-r--r--  1 aeleekim  staff  159448993 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;53;29.mov
+-rw-r--r--  1 aeleekim  staff  252717945 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/clip-2011-02-25 19;55;28.mov
+-rw-r--r--  1 aeleekim  staff  113587 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  25672 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  922486841 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 3일째/clip-2011-02-26 18;13;33.mov
+-rw-r--r--  1 aeleekim  staff  1237414393 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 3일째/clip-2011-02-26 18;18;06.mov
+-rw-r--r--  1 aeleekim  staff  38531 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7352 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  496803369 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 4일째/clip-2011-03-07 18;42;16.mov
+-rw-r--r--  1 aeleekim  staff  1169851641 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 4일째/clip-2011-03-07 18;43;56.mov
+-rw-r--r--  1 aeleekim  staff  37975 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 4일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7052 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 4일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  895576209 Mar  9  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 5일째/clip-2011-03-09 14;01;54.mov
+-rw-r--r--  1 aeleekim  staff  20607 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 5일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4360 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 3- 9- - 5일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  253092953 Apr 15  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15-/clip-2011-04-15 09;38;39.mov
+-rw-r--r--  1 aeleekim  staff  6791 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2868 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  308169585 Apr 15  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 1일째/clip-2011-04-10 17;22;59.mov
+-rw-r--r--  1 aeleekim  staff  465458721 Apr 15  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 1일째/clip-2011-04-10 17;23;36.mov
+-rw-r--r--  1 aeleekim  staff  17151 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5260 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2201808929 Apr 15  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 2일째/clip-2011-04-15 09;20;20.mov
+-rw-r--r--  1 aeleekim  staff  1320540185 Apr 15  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 2일째/clip-2011-04-15 09;24;40.mov
+-rw-r--r--  1 aeleekim  staff  22718651 Apr 15  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 2일째/clip-2011-04-15 09;38;39.mov
+-rw-r--r--  1 aeleekim  staff  810471401 Apr 15  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 2일째/clip-2011-04-15 12;46;20.mov
+-rw-r--r--  1 aeleekim  staff  867958257 Apr 17  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 2일째/clip-2011-04-17 17;43;50.mov
+-rw-r--r--  1 aeleekim  staff  100957 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  18100 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 15- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  63765 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 10일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  6360 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 10일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  53929 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 11일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4992 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 11일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  31113 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 12일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3936 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 12일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  98888 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 13일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  8484 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 13일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  41622 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 14일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4404 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 14일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  16961 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3144 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  38190 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4232 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  39981 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4320 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  56055 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 4일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5880 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 4일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  15310 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 5일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4440 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 5일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  49109 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 6일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4776 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 6일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  37057 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 7일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4176 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 7일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  84432 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 8일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7716 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 8일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  62592 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 9일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5784 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 9일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  929184233 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 1일째/clip-2011-03-13 17;53;23.mov
+-rw-r--r--  1 aeleekim  staff  20283 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4360 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1483442433 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/clip-2011-04-04 14;25;22.mov
+-rw-r--r--  1 aeleekim  staff  479997273 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/clip-2011-04-04 14;27;57.mov
+-rw-r--r--  1 aeleekim  staff  422940977 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/clip-2011-04-04 14;53;59.mov
+-rw-r--r--  1 aeleekim  staff  277213449 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/clip-2011-04-04 14;55;01 1.mov
+-rw-r--r--  1 aeleekim  staff  120023775 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/clip-2011-04-04 14;55;01.mov
+-rw-r--r--  1 aeleekim  staff  43558265 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/clip-2011-04-04 15;14;55.mov
+-rw-r--r--  1 aeleekim  staff  366682521 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/clip-2011-04-04 15;35;43.mov
+-rw-r--r--  1 aeleekim  staff  549124609 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/clip-2011-04-04 15;37;20.mov
+-rw-r--r--  1 aeleekim  staff  92822 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  21318 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  573437889 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 1일째/clip-2011-05-08 13;30;32.mov
+-rw-r--r--  1 aeleekim  staff  2266862329 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 1일째/clip-2011-05-10 12;05;50.mov
+-rw-r--r--  1 aeleekim  staff  53103 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  8692 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3381703121 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 11;13;04.mov
+-rw-r--r--  1 aeleekim  staff  824576065 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 11;55;41.mov
+-rw-r--r--  1 aeleekim  staff  1408668281 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 12;03;56.mov
+-rw-r--r--  1 aeleekim  staff  379209379 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 12;05;50.mov
+-rw-r--r--  1 aeleekim  staff  786471753 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 12;10;43.mov
+-rw-r--r--  1 aeleekim  staff  199439033 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 15;32;49.mov
+-rw-r--r--  1 aeleekim  staff  99383961 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 15;33;10.mov
+-rw-r--r--  1 aeleekim  staff  231638825 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 15;33;54.mov
+-rw-r--r--  1 aeleekim  staff  918654761 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 15;34;41.mov
+-rw-r--r--  1 aeleekim  staff  878006097 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 15;49;03.mov
+-rw-r--r--  1 aeleekim  staff  1561544825 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 15;52;23.mov
+-rw-r--r--  1 aeleekim  staff  559931881 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 15;55;59.mov
+-rw-r--r--  1 aeleekim  staff  1084100945 May 10  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/clip-2011-05-10 15;57;58.mov
+-rw-r--r--  1 aeleekim  staff  228017 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  40316 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 10- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  101371 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  12328 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  277882721 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 1일째/clip-2011-05-10 17;42;48.mov
+-rw-r--r--  1 aeleekim  staff  108755569 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 1일째/clip-2011-05-10 17;43;22.mov
+-rw-r--r--  1 aeleekim  staff  260928705 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 1일째/clip-2011-05-10 17;44;37.mov
+-rw-r--r--  1 aeleekim  staff  99047529 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 1일째/clip-2011-05-10 17;51;33.mov
+-rw-r--r--  1 aeleekim  staff  827859777 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 1일째/clip-2011-05-10 17;52;07.mov
+-rw-r--r--  1 aeleekim  staff  679494881 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 1일째/clip-2011-05-10 18;22;49.mov
+-rw-r--r--  1 aeleekim  staff  47779 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  13152 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  418862793 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 2일째/clip-2011-05-12 19;34;33.mov
+-rw-r--r--  1 aeleekim  staff  1589397281 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 2일째/clip-2011-05-12 19;35;20.mov
+-rw-r--r--  1 aeleekim  staff  44915 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7576 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  976481641 May 26  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 26- - 1일째/clip-2011-05-20 19;18;33.mov
+-rw-r--r--  1 aeleekim  staff  84676 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 26- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  9426 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 26- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  627896913 May 26  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 26- - 2일째/clip-2011-05-26 15;54;34.mov
+-rw-r--r--  1 aeleekim  staff  13333 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 26- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3488 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 26- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  563742809 May  4  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 1일째/clip-2011-04-23 15;26;43.mov
+-rw-r--r--  1 aeleekim  staff  14039 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3676 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  355315697 May  4  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 2일째/clip-2011-05-01 09;37;29.mov
+-rw-r--r--  1 aeleekim  staff  664418129 May  4  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 2일째/clip-2011-05-01 10;31;11.mov
+-rw-r--r--  1 aeleekim  staff  142397449 May  4  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 2일째/clip-2011-05-01 16;21;55.mov
+-rw-r--r--  1 aeleekim  staff  18965473 May  4  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 2일째/clip-2011-05-01 17;08;25.mov
+-rw-r--r--  1 aeleekim  staff  30135 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  8956 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 4- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1215450849 Jun 17  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 6- 17- - 1일째/clip-2011-05-27 13;31;10.mov
+-rw-r--r--  1 aeleekim  staff  29933 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 6- 17- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5480 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 6- 17- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  284498761 Jun 17  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 6- 17- - 2일째/clip-2011-05-28 18;26;35.mov
+-rw-r--r--  1 aeleekim  staff  8849 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 6- 17- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3020 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 6- 17- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  198518689 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 1일째/clip-2011-06-25 18;50;13.mov
+-rw-r--r--  1 aeleekim  staff  723664833 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 1일째/clip-2011-06-25 19;07;47.mov
+-rw-r--r--  1 aeleekim  staff  23727 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  6104 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1139873022 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-05 17_52_03 (id).mov
+-rw-r--r--  1 aeleekim  staff  1799919814 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-07 11_04_08 (id).mov
+-rw-r--r--  1 aeleekim  staff  199204542 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-14 10_59_21 (id).mov
+-rw-r--r--  1 aeleekim  staff  414132398 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-14 10_59_49 (id).mov
+-rw-r--r--  1 aeleekim  staff  2074309834 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-17 18_45_45 (id).mov
+-rw-r--r--  1 aeleekim  staff  700901382 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-17 18_51_00 (id).mov
+-rw-r--r--  1 aeleekim  staff  141256490 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-21 10_13_28 (id).mov
+-rw-r--r--  1 aeleekim  staff  149047106 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-21 10_14_30 (id).mov
+-rw-r--r--  1 aeleekim  staff  440168258 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-21 10_15_03 (id).mov
+-rw-r--r--  1 aeleekim  staff  4477354 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-24 12_24_33 (id).mov
+-rw-r--r--  1 aeleekim  staff  199344402 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-24 12_24_38 (id).mov
+-rw-r--r--  1 aeleekim  staff  87447078 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-24 12_25_14 (id).mov
+-rw-r--r--  1 aeleekim  staff  244455966 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-24 12_26_00 (id).mov
+-rw-r--r--  1 aeleekim  staff  48365418 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-24 12_27_18 (id).mov
+-rw-r--r--  1 aeleekim  staff  640132890 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-24 12_28_56 (id).mov
+-rw-r--r--  1 aeleekim  staff  197988918 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-25 08_58_05 (id).mov
+-rw-r--r--  1 aeleekim  staff  410798014 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-25 08_58_44 (id).mov
+-rw-r--r--  1 aeleekim  staff  1442207950 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-29 09_55_22 (id).mov
+-rw-r--r--  1 aeleekim  staff  1602988290 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-29 16_44_22 (id).mov
+-rw-r--r--  1 aeleekim  staff  1224565410 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-07-30 13_10_30 (id).mov
+-rw-r--r--  1 aeleekim  staff  2004678558 Aug 19  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/2011-08-11 11_06_55 (id).mov
+-rw-r--r--  1 aeleekim  staff  329264113 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/clip-2011-06-23 09;25;58.mov
+-rw-r--r--  1 aeleekim  staff  1140506801 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/clip-2011-06-23 09;36;28.mov
+-rw-r--r--  1 aeleekim  staff  287054913 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/clip-2011-06-23 09;38;15.mov
+-rw-r--r--  1 aeleekim  staff  141918625 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/clip-2011-06-27 12;11;12.mov
+-rw-r--r--  1 aeleekim  staff  450701 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  84298 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  92498993 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 3일째/clip-2011-06-25 18;50;13.mov
+-rw-r--r--  1 aeleekim  staff  75290953 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 3일째/clip-2011-06-25 18;51;27.mov
+-rw-r--r--  1 aeleekim  staff  170168913 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 3일째/clip-2011-06-25 18;52;26.mov
+-rw-r--r--  1 aeleekim  staff  792781577 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 3일째/clip-2011-06-25 18;53;15.mov
+-rw-r--r--  1 aeleekim  staff  642640467 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 3일째/clip-2011-06-25 19;07;47.mov
+-rw-r--r--  1 aeleekim  staff  304494905 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 3일째/clip-2011-06-25 19;37;01.mov
+-rw-r--r--  1 aeleekim  staff  54583 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  14124 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1088988113 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 5일째/clip-2011-06-28 08;25;46.mov
+-rw-r--r--  1 aeleekim  staff  28227 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 5일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4924 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 5일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  93252865 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 12;44;57.mov
+-rw-r--r--  1 aeleekim  staff  231185401 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 12;45;14.mov
+-rw-r--r--  1 aeleekim  staff  427352505 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 12;45;52.mov
+-rw-r--r--  1 aeleekim  staff  84044401 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 12;46;50.mov
+-rw-r--r--  1 aeleekim  staff  167666225 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 12;47;08.mov
+-rw-r--r--  1 aeleekim  staff  1703504153 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 13;05;22.mov
+-rw-r--r--  1 aeleekim  staff  95550699 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 13;12;07.mov
+-rw-r--r--  1 aeleekim  staff  447812369 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 13;12;29.mov
+-rw-r--r--  1 aeleekim  staff  98749681 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 13;13;18.mov
+-rw-r--r--  1 aeleekim  staff  78891249 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 15;47;23.mov
+-rw-r--r--  1 aeleekim  staff  340726361 Jul  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/clip-2011-07-02 15;47;53.mov
+-rw-r--r--  1 aeleekim  staff  103703 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  25328 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 7- 3- - 6일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  2059258753 Aug 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27-/clip-2011-08-24 15;47;13.mov
+-rw-r--r--  1 aeleekim  staff  49007 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7476 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1494053673 Aug 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 1일째/clip-2011-08-20 18;22;01.mov
+-rw-r--r--  1 aeleekim  staff  152038 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  17442 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  263765585 Aug 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 2일째/clip-2011-08-24 15;46;25.mov
+-rw-r--r--  1 aeleekim  staff  19825737 Aug 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 2일째/clip-2011-08-24 15;47;13.mov
+-rw-r--r--  1 aeleekim  staff  11759 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  4624 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  210143457 Aug 27  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 3일째/clip-2011-08-27 09;35;59.mov
+-rw-r--r--  1 aeleekim  staff  8097 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 3일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3032 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 3일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  863389505 Aug 28  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 28-/clip-2011-08-27 14;41;05.mov
+-rw-r--r--  1 aeleekim  staff  1552718137 Aug 28  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 28-/clip-2011-08-27 14;43;18.mov
+-rw-r--r--  1 aeleekim  staff  42727 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 28-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7704 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 28-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  684156145 Sep  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 1일째/clip-2011-08-29 09;47;53.mov
+-rw-r--r--  1 aeleekim  staff  1216502369 Sep  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 1일째/clip-2011-08-29 09;49;21.mov
+-rw-r--r--  1 aeleekim  staff  41751 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  7736 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  858947153 Sep  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-03 11;37;23.mov
+-rw-r--r--  1 aeleekim  staff  1643473129 Sep  3  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-03 11;56;07.mov
+-rw-r--r--  1 aeleekim  staff  405221361 Sep 21  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-10 15;55;51.mov
+-rw-r--r--  1 aeleekim  staff  348729273 Sep 21  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-10 15;59;12.mov
+-rw-r--r--  1 aeleekim  staff  525855569 Sep 21  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-10 16;00;58.mov
+-rw-r--r--  1 aeleekim  staff  137997945 Sep 21  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-13 19;19;16.mov
+-rw-r--r--  1 aeleekim  staff  410212409 Sep 21  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-13 19;19;42.mov
+-rw-r--r--  1 aeleekim  staff  642499241 Sep 21  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-13 19;20;26.mov
+-rw-r--r--  1 aeleekim  staff  1834616561 Sep 21  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-20 14;41;30.mov
+-rw-r--r--  1 aeleekim  staff  2908363025 Sep 21  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/clip-2011-09-20 14;44;48.mov
+-rw-r--r--  1 aeleekim  staff  190079 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  34348 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 9- 3- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  239510 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  41702 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  58889434 Nov 16  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/MOV01718.mov
+-rw-r--r--  1 aeleekim  staff  221530994 Nov 16  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/MOV01748.mov
+-rw-r--r--  1 aeleekim  staff  298881258 Nov 16  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/MOV01749.mov
+-rw-r--r--  1 aeleekim  staff  311614362 Nov 16  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/MOV01805.mov
+-rw-r--r--  1 aeleekim  staff  104389786 Nov 16  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/MOV01810.mov
+-rw-r--r--  1 aeleekim  staff  469759906 Nov 16  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/MOV02333.mov
+-rw-r--r--  1 aeleekim  staff  146542658 Nov 16  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11-11-16/MOV02353.mov
+-rw-r--r--  1 aeleekim  staff  641087889 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 1일째/clip-2011-12-30 12;19;15.mov
+-rw-r--r--  1 aeleekim  staff  546512249 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 1일째/clip-2011-12-30 12;22;28.mov
+-rw-r--r--  1 aeleekim  staff  25787 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  5944 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  165015777 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-02 14;55;10.mov
+-rw-r--r--  1 aeleekim  staff  1653850729 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-02 14;55;52.mov
+-rw-r--r--  1 aeleekim  staff  1713853001 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-02 14;59;10.mov
+-rw-r--r--  1 aeleekim  staff  1380148241 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-02 17;01;19.mov
+-rw-r--r--  1 aeleekim  staff  343941849 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-02 19;44;39.mov
+-rw-r--r--  1 aeleekim  staff  219727513 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-02 19;45;28.mov
+-rw-r--r--  1 aeleekim  staff  413379825 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-03 10;04;48.mov
+-rw-r--r--  1 aeleekim  staff  169799865 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-07 17;27;59.mov
+-rw-r--r--  1 aeleekim  staff  399841545 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-07 17;29;11.mov
+-rw-r--r--  1 aeleekim  staff  1022982977 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-16 20;43;29.mov
+-rw-r--r--  1 aeleekim  staff  933521945 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-16 20;45;21.mov
+-rw-r--r--  1 aeleekim  staff  162976441 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-16 20;48;13.mov
+-rw-r--r--  1 aeleekim  staff  130257105 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/clip-2012-01-23 20;23;04.mov
+-rw-r--r--  1 aeleekim  staff  183209 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  35696 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 1- 29- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  436304897 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-11 18;19;09.mov
+-rw-r--r--  1 aeleekim  staff  140369681 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-11 18;21;34.mov
+-rw-r--r--  1 aeleekim  staff  252761665 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-11 18;22;39.mov
+-rw-r--r--  1 aeleekim  staff  339410497 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-11 18;53;39.mov
+-rw-r--r--  1 aeleekim  staff  56838145 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-11 19;21;51.mov
+-rw-r--r--  1 aeleekim  staff  2759428729 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-25 10;15;15.mov
+-rw-r--r--  1 aeleekim  staff  360156969 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-25 10;18;53.mov
+-rw-r--r--  1 aeleekim  staff  1050377361 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-25 10;19;27.mov
+-rw-r--r--  1 aeleekim  staff  1659956777 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-25 11;00;35.mov
+-rw-r--r--  1 aeleekim  staff  1562000689 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-29 11;52;13.mov
+-rw-r--r--  1 aeleekim  staff  886829225 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-29 11;54;43.mov
+-rw-r--r--  1 aeleekim  staff  334786849 Mar 31  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-29 12;42;47 1.mov
+-rw-r--r--  1 aeleekim  staff  242472905 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-02-29 12;43;25.mov
+-rw-r--r--  1 aeleekim  staff  1088937761 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-13 16;03;59.mov
+-rw-r--r--  1 aeleekim  staff  193004529 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-16 13;22;09.mov
+-rw-r--r--  1 aeleekim  staff  786396977 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 16;48;40.mov
+-rw-r--r--  1 aeleekim  staff  606582305 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 16;49;35.mov
+-rw-r--r--  1 aeleekim  staff  1149347185 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 16;53;45.mov
+-rw-r--r--  1 aeleekim  staff  1514319705 Apr  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 17;04;35 1.mov
+-rw-r--r--  1 aeleekim  staff  431370761 Mar 31  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 17;08;29 1.mov
+-rw-r--r--  1 aeleekim  staff  127945689 Mar 31  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 17;10;20 1.mov
+-rw-r--r--  1 aeleekim  staff  171232569 Apr  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 17;45;54 1.mov
+-rw-r--r--  1 aeleekim  staff  286740497 Mar 31  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 17;55;45 1.mov
+-rw-r--r--  1 aeleekim  staff  1073829225 Mar 31  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 17;59;23 1.mov
+-rw-r--r--  1 aeleekim  staff  431401921 Apr  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 18;10;32.mov
+-rw-r--r--  1 aeleekim  staff  13460185 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 18;13;30.mov
+-rw-r--r--  1 aeleekim  staff  651253513 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 18;13;35.mov
+-rw-r--r--  1 aeleekim  staff  505956969 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 18;18;23.mov
+-rw-r--r--  1 aeleekim  staff  260917177 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 18;19;07.mov
+-rw-r--r--  1 aeleekim  staff  96267113 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-19 20;35;09.mov
+-rw-r--r--  1 aeleekim  staff  773139217 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-25 19;50;09.mov
+-rw-r--r--  1 aeleekim  staff  29348833 Mar 31  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-29 16;48;18 1.mov
+-rw-r--r--  1 aeleekim  staff  29348833 Mar 30  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-29 16;48;18.mov
+-rw-r--r--  1 aeleekim  staff  1098650073 Mar 31  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/clip-2012-03-29 16;48;33.mov
+-rw-r--r--  1 aeleekim  staff  418003 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  83264 Apr 29  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 3- 30-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3180 Apr 19  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 17-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  502449793 Apr 17  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 17- 1/clip-2012-04-17 12;47;31.mov
+-rw-r--r--  1 aeleekim  staff  11205 Apr 19  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 17- 1/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  3188 Apr 19  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 17- 1/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  183975801 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 1일째/clip-2012-04-06 18;09;05.mov
+-rw-r--r--  1 aeleekim  staff  206180169 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 1일째/clip-2012-04-06 18;16;25.mov
+-rw-r--r--  1 aeleekim  staff  1251007625 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 1일째/clip-2012-04-06 18;29;48.mov
+-rw-r--r--  1 aeleekim  staff  603777761 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 1일째/clip-2012-04-06 18;33;32.mov
+-rw-r--r--  1 aeleekim  staff  701208361 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 1일째/clip-2012-04-06 18;35;41.mov
+-rw-r--r--  1 aeleekim  staff  51351 Apr 28  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 1일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  12128 Apr 28  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 1일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  238030305 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-07 11;49;06.mov
+-rw-r--r--  1 aeleekim  staff  2038311401 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-07 11;50;00.mov
+-rw-r--r--  1 aeleekim  staff  179583177 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-07 19;19;42.mov
+-rw-r--r--  1 aeleekim  staff  66976265 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-07 19;20;11.mov
+-rw-r--r--  1 aeleekim  staff  58390337 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-07 19;49;47.mov
+-rw-r--r--  1 aeleekim  staff  2117742993 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-07 21;26;48.mov
+-rw-r--r--  1 aeleekim  staff  313035121 Apr  7  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-07 21;29;38.mov
+-rw-r--r--  1 aeleekim  staff  377720737 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 12;38;49.mov
+-rw-r--r--  1 aeleekim  staff  639871049 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 12;40;16.mov
+-rw-r--r--  1 aeleekim  staff  2132255569 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 12;41;25.mov
+-rw-r--r--  1 aeleekim  staff  1408407009 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 12;44;21.mov
+-rw-r--r--  1 aeleekim  staff  229198409 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 19;35;59.mov
+-rw-r--r--  1 aeleekim  staff  966136889 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 19;37;05.mov
+-rw-r--r--  1 aeleekim  staff  2097602817 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 19;39;35.mov
+-rw-r--r--  1 aeleekim  staff  632006921 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 19;44;38.mov
+-rw-r--r--  1 aeleekim  staff  234900305 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 19;46;03.mov
+-rw-r--r--  1 aeleekim  staff  1233993577 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 20;32;42.mov
+-rw-r--r--  1 aeleekim  staff  1382293729 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 20;34;11.mov
+-rw-r--r--  1 aeleekim  staff  1936182169 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-08 20;41;10.mov
+-rw-r--r--  1 aeleekim  staff  1345783705 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-12 09;19;47.mov
+-rw-r--r--  1 aeleekim  staff  3153736377 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-13 09;39;35.mov
+-rw-r--r--  1 aeleekim  staff  3550989105 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-14 18;20;00.mov
+-rw-r--r--  1 aeleekim  staff  520915897 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-14 18;24;31.mov
+-rw-r--r--  1 aeleekim  staff  28042177 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-14 18;30;32.mov
+-rw-r--r--  1 aeleekim  staff  1031496945 Apr 15  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/clip-2012-04-14 18;30;51.mov
+-rw-r--r--  1 aeleekim  staff  515047 Apr 28  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  85036 Apr 28  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 4- 7- - 2일째/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  447223897 May 21  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 5- 21-/clip-2012-05-18 13;35;50.mov
+-rw-r--r--  1 aeleekim  staff  494792001 May 21  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 5- 21-/clip-2012-05-19 15;35;02.mov
+-rw-r--r--  1 aeleekim  staff  769128169 May 21  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 5- 21-/clip-2012-05-19 15;36;12.mov
+-rw-r--r--  1 aeleekim  staff  35587 May 21  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 5- 21-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  8436 May 21  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 5- 21-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  227554017 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 15;51;23.mov
+-rw-r--r--  1 aeleekim  staff  1965446641 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 15;55;52.mov
+-rw-r--r--  1 aeleekim  staff  657601201 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 16;03;19.mov
+-rw-r--r--  1 aeleekim  staff  42636961 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 16;06;14.mov
+-rw-r--r--  1 aeleekim  staff  769158049 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 16;06;34.mov
+-rw-r--r--  1 aeleekim  staff  510135313 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 16;08;54.mov
+-rw-r--r--  1 aeleekim  staff  390119417 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 16;14;10.mov
+-rw-r--r--  1 aeleekim  staff  611590313 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 16;14;45.mov
+-rw-r--r--  1 aeleekim  staff  606602449 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 16;18;57.mov
+-rw-r--r--  1 aeleekim  staff  551416049 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-06 16;29;41.mov
+-rw-r--r--  1 aeleekim  staff  692474313 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-09 20;22;03.mov
+-rw-r--r--  1 aeleekim  staff  1119105153 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-10 19;17;14.mov
+-rw-r--r--  1 aeleekim  staff  1474449825 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-10 19;30;24.mov
+-rw-r--r--  1 aeleekim  staff  695459977 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-10 19;32;53.mov
+-rw-r--r--  1 aeleekim  staff  114420481 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-13 21;17;56.mov
+-rw-r--r--  1 aeleekim  staff  163622473 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-13 21;18;11.mov
+-rw-r--r--  1 aeleekim  staff  95427089 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-13 21;18;30.mov
+-rw-r--r--  1 aeleekim  staff  638514097 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-28 15;41;28.mov
+-rw-r--r--  1 aeleekim  staff  898181017 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/clip-2012-06-30 16;10;19.mov
+-rw-r--r--  1 aeleekim  staff  245737 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  49124 Jul  1  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 1-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  1844512121 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/clip-2012-06-13 21;18;30.mov
+-rw-r--r--  1 aeleekim  staff  638514081 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/clip-2012-06-28 15;41;28.mov
+-rw-r--r--  1 aeleekim  staff  898181001 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/clip-2012-06-30 16;10;19.mov
+-rw-r--r--  1 aeleekim  staff  799968433 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/clip-2012-07-02 13;58;23.mov
+-rw-r--r--  1 aeleekim  staff  1202039161 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/clip-2012-07-02 14;00;25.mov
+-rw-r--r--  1 aeleekim  staff  1931224185 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/clip-2012-07-02 14;04;13.mov
+-rw-r--r--  1 aeleekim  staff  31011921 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/clip-2012-07-04 10;55;06.mov
+-rw-r--r--  1 aeleekim  staff  1112024001 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/clip-2012-07-08 10;41;59.mov
+-rw-r--r--  1 aeleekim  staff  171023 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--@ 1 aeleekim  staff  28158 Jul 26  2012 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 12- 7- 26-/iMovie Thumbnails/iMovie Movie Cache/Cache-30.mov
+-rw-r--r--  1 aeleekim  staff  64439958 Oct  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0010.MOV
+-rw-r--r--  1 aeleekim  staff  31100160 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0031.MOV
+-rw-r--r--  1 aeleekim  staff  175552391 Oct  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0033 1.MOV
+-rw-r--r--  1 aeleekim  staff  175552391 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0033.MOV
+-rw-r--r--  1 aeleekim  staff  39887735 Oct  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0039 1.MOV
+-rw-r--r--  1 aeleekim  staff  39887735 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0039.MOV
+-rw-r--r--  1 aeleekim  staff  32477172 Oct  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0051 1.MOV
+-rw-r--r--  1 aeleekim  staff  32477172 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0051.MOV
+-rw-r--r--  1 aeleekim  staff  6227914 Oct  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0052 1.MOV
+-rw-r--r--  1 aeleekim  staff  6227914 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0052.MOV
+-rw-r--r--  1 aeleekim  staff  5419893 Sep  3  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0053.MOV
+-rw-r--r--  1 aeleekim  staff  33960407 Oct  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0076.MOV
+-rw-r--r--  1 aeleekim  staff  15617196 Oct  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0077.MOV
+-rw-r--r--  1 aeleekim  staff  13065462 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0799.MOV
+-rw-r--r--  1 aeleekim  staff  29826793 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0800.MOV
+-rw-r--r--  1 aeleekim  staff  38133588 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0801.MOV
+-rw-r--r--  1 aeleekim  staff  34409289 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0872.MOV
+-rw-r--r--  1 aeleekim  staff  14490724 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0972 1.MOV
+-rw-r--r--  1 aeleekim  staff  42738809 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_0979 1.MOV
+-rw-r--r--  1 aeleekim  staff  5595653 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1054.MOV
+-rw-r--r--  1 aeleekim  staff  17787939 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1055 1.MOV
+-rw-r--r--  1 aeleekim  staff  31066228 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1062.MOV
+-rw-r--r--  1 aeleekim  staff  6317075 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1070 1.MOV
+-rw-r--r--  1 aeleekim  staff  2971918 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1094.MOV
+-rw-r--r--  1 aeleekim  staff  1780382 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1095.MOV
+-rw-r--r--  1 aeleekim  staff  15597570 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1096.MOV
+-rw-r--r--  1 aeleekim  staff  15445722 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1097 1.MOV
+-rw-r--r--  1 aeleekim  staff  4156004 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1132.MOV
+-rw-r--r--  1 aeleekim  staff  3522050 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1133.MOV
+-rw-r--r--  1 aeleekim  staff  9788318 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1134.MOV
+-rw-r--r--  1 aeleekim  staff  33906294 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1135.MOV
+-rw-r--r--  1 aeleekim  staff  41243860 Apr  8  2012 /Volumes/Apple/iMovie Events.localized//iPhone movies/IMG_1158.MOV
+-rw-r--r--  1 aeleekim  staff  13349153 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0666.MOV
+-rw-r--r--  1 aeleekim  staff  15461177 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0670.MOV
+-rw-r--r--  1 aeleekim  staff  2613464 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0681.MOV
+-rw-r--r--  1 aeleekim  staff  34491033 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0682.MOV
+-rw-r--r--  1 aeleekim  staff  1125326 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0683.MOV
+-rw-r--r--  1 aeleekim  staff  9830752 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0684.MOV
+-rw-r--r--  1 aeleekim  staff  4505114 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0685.MOV
+-rw-r--r--  1 aeleekim  staff  4743631 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0686.MOV
+-rw-r--r--  1 aeleekim  staff  4729955 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0687.MOV
+-rw-r--r--  1 aeleekim  staff  16398616 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0688.MOV
+-rw-r--r--  1 aeleekim  staff  20603008 Jan 29  2012 /Volumes/Apple/iMovie Events.localized//White Flint Mall/IMG_0689.MOV
+-rw-r--r--  1 aeleekim  staff  14210425 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 1일째/IMG_0207.MOV
+-rw-r--r--  1 aeleekim  staff  34716649 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 2일째/IMG_0218.MOV
+-rw-r--r--  1 aeleekim  staff  36246093 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 3일째/IMG_0252.MOV
+-rw-r--r--  1 aeleekim  staff  65518110 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 4일째/IMG_0268.MOV
+-rw-r--r--  1 aeleekim  staff  580976 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 5일째/IMG_0269.MOV
+-rw-r--r--  1 aeleekim  staff  13539037 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 5일째/IMG_0270.MOV
+-rw-r--r--  1 aeleekim  staff  44757450 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 6일째/IMG_0272.MOV
+-rw-r--r--  1 aeleekim  staff  33460066 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 7일째/IMG_0273.MOV
+-rw-r--r--  1 aeleekim  staff  99740951 Feb 20  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 2- 20- - 8일째/IMG_0274.MOV
+-rw-r--r--  1 aeleekim  staff  74275920 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 10일째/IMG_0315.MOV
+-rw-r--r--  1 aeleekim  staff  48941501 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 11일째/IMG_0317.MOV
+-rw-r--r--  1 aeleekim  staff  29140811 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 12일째/IMG_0326.MOV
+-rw-r--r--  1 aeleekim  staff  88108677 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 13일째/IMG_0327.MOV
+-rw-r--r--  1 aeleekim  staff  1618088 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 13일째/IMG_0328.MOV
+-rw-r--r--  1 aeleekim  staff  37718491 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 14일째/IMG_0351.MOV
+-rw-r--r--  1 aeleekim  staff  14210425 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 1일째/IMG_0207.MOV
+-rw-r--r--  1 aeleekim  staff  34716649 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 2일째/IMG_0218.MOV
+-rw-r--r--  1 aeleekim  staff  36246093 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 3일째/IMG_0252.MOV
+-rw-r--r--  1 aeleekim  staff  65518110 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 4일째/IMG_0268.MOV
+-rw-r--r--  1 aeleekim  staff  580976 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 5일째/IMG_0269.MOV
+-rw-r--r--  1 aeleekim  staff  13539037 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 5일째/IMG_0270.MOV
+-rw-r--r--  1 aeleekim  staff  44757450 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 6일째/IMG_0272.MOV
+-rw-r--r--  1 aeleekim  staff  33460066 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 7일째/IMG_0273.MOV
+-rw-r--r--  1 aeleekim  staff  99740951 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 8일째/IMG_0274.MOV
+-rw-r--r--  1 aeleekim  staff  63587903 Apr 24  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 24- - 9일째/IMG_0312.MOV
+-rw-r--r--  1 aeleekim  staff  10820889 Apr  5  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 4- 5- - 2일째/IMG_0593.MOV
+-rw-r--r--  1 aeleekim  staff  41937532 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12-/IMG_0358.MOV
+-rw-r--r--  1 aeleekim  staff  54990878 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12-/IMG_0359.MOV
+-rw-r--r--  1 aeleekim  staff  8122414 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12-/IMG_0360.MOV
+-rw-r--r--  1 aeleekim  staff  12589081 May 12  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 12-/IMG_0361.MOV
+-rw-r--r--  1 aeleekim  staff  59019347 May 26  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 5- 26- - 1일째/IMG_0374.MOV
+-rw-r--r--  1 aeleekim  staff  13065462 Aug 28  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 1일째/IMG_0799.MOV
+-rw-r--r--  1 aeleekim  staff  29826793 Aug 28  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 1일째/IMG_0800.MOV
+-rw-r--r--  1 aeleekim  staff  38133588 Aug 28  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 1일째/IMG_0801.MOV
+-rw-r--r--  1 aeleekim  staff  34409289 Aug 28  2011 /Volumes/Apple/iMovie Events.localized//새로운 이벤트 11- 8- 27- - 1일째/IMG_0872.MOV
