@@ -9,7 +9,7 @@ grep -i "mov$" imovie_project_proxies.txt > imovie_project_proxies2.txt
 ````
 3. 2에서 클립이름들 추출
 ````sh
-extract_clip_names.py -> extra_files.txt
+./extract_clip_names.py |sort|uniq > extr_files.txt
 ````
 4. 3과 이벤트 파일들 (apple-event-files.txt) 비교, 미사용 파일 추출
 ````sh
@@ -18,4 +18,11 @@ find_unused.py -> unused_found.txt
 
 ### TODOs ###
 
-1. Apple만 파악한 것으로 보임: 확인
+1. ~~Apple만 파악한 것으로 보임: 확인~~
+
+### 확인 ###
+1. unused_found.txt : Apple만
+````sh
+python find_unused.py |grep -v cache
+````
+2. unused_foudn_{data2/main}.txt 추가함 (2015/8/8)
