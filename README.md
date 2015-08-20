@@ -26,3 +26,4 @@ find_unused.py -> unused_found.txt
 python find_unused.py |grep -v cache
 ````
 2. unused_foudn_{data2/main}.txt 추가함 (2015/8/8)
+3. Per commit bc1ee3a, Main is not wrong
