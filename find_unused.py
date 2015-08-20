@@ -6,7 +6,7 @@ for s in f:
 	s = s.strip().lower()
 	extr_files.append(s)
 
-f = open("main-event-files.txt")
+f = open("apple-event-files.txt")
 
 for s in f:
 	s = s.strip().lower()
