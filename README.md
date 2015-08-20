@@ -37,3 +37,17 @@
 
 2. unused_found_{data2/main}.txt 추가함 (2015/8/8)
 3. Commit bc1ee3a 관련, extr_files.txt 문제없음 (Main과 상관없음, 프로세스 확인 결과 정확함: 위)
+
+---
+
+### 최종 결과물 ###
+
+````
+-rw-rw-r--  1 aeleekim  staff    73827 Oct  5  2014 unused_found.txt
+-rw-r--r--  1 aeleekim  staff     6823 Aug  8 22:45 unused_found_data2.txt
+-rw-r--r--  1 aeleekim  staff     1832 Aug  8 22:50 unused_found_main.txt
+````
+
+* Nex클립은 clip-date time.mov 형식이므로 위치이동이 있더라도 파일이름으로 찾기 쉬움. 
+* 아이폰 클립은 img_#.mov 형식이므로 위험할 수 있으나 수가 적음
+* clip: 387, img: 61
