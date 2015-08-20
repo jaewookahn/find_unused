@@ -20,10 +20,10 @@ find_unused.py -> unused_found.txt
 
 1. ~~Apple만 파악한 것으로 보임: 확인~~
 
-### 확인 ###
-1. unused_found.txt : Apple만
+### 확인 (2015.8.19) ###
+1. unused_found.txt : Apple 이벤트 중 사용되지 않은 클립들 (사용된 클립들: extr_files.txt)
 ````sh
 python find_unused.py |grep -v cache
 ````
-2. unused_foudn_{data2/main}.txt 추가함 (2015/8/8)
-3. Per commit bc1ee3a, Main is not wrong
+2. unused_found_{data2/main}.txt 추가함 (2015/8/8)
+3. Per commit bc1ee3a, extr_files.txt is not wrong (nothing to do with Main, process re-checked and confirmed correct)
