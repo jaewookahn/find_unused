@@ -26,4 +26,4 @@ find_unused.py -> unused_found.txt
 python find_unused.py |grep -v cache
 ````
 2. unused_found_{data2/main}.txt 추가함 (2015/8/8)
-3. Per commit bc1ee3a, extr_files.txt is not wrong (nothing to do with Main, process re-checked and confirmed correct)
+3. Commit bc1ee3a 관련, extr_files.txt 문제없음 (Main과 상관없음, 프로세스 확인 결과 정확함: 위)
