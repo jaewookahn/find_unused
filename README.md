@@ -3,6 +3,8 @@
 
 1. 2014년 가을 크래시 당시 파일들을 복구하던 중 옛날 (2011~2012) 아이무비 클립들 중 미사용분이 많음을 알게 됨
 2. 아이무비 프로젝트 파일들이 파싱 가능 (Proxies): 사용한 클립들 파악 (...proxies*.txt)
+    * find . | grep Proxies > imovie_project_proxies.txt
+    * grep -i "mov$" imovie_project_proxies.txt > imovie_project_proxies2.txt
 3. 2에서 클립이름들 추출: extract_clip_names.py -> extra_files.txt
 4. 3과 이벤트 파일들 (apple-event-files.txt) 비교, 미사용 파일 추출: find_unused.py -> unused_found.txt
 
