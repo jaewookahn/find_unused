@@ -6,7 +6,7 @@
 ````sh
 find . | grep Proxies > imovie_project_proxies.txt
 grep -i "mov$" imovie_project_proxies.txt > imovie_project_proxies2.txt
-````
+    ````
 3. 2에서 클립이름들 추출
 ````sh
 ./extract_clip_names.py |sort|uniq > extr_files.txt
